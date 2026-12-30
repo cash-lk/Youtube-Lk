@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">YouTube LK</string>
+    <string name="tagline">ශ්‍රී ලංකාවේ සහ ලොව පුරා නිර්මාණකරුවන් සඳහා</string>
+    <string name="nav_dashboard">පුවරුව</string>
+    <string name="nav_channel">නාලිකාව</string>
+    <string name="nav_ai_studio">AI මැදිරිය</string>
+    <string name="nav_plans">සැලසුම්</string>
+    <string name="nav_profile">පැතිකඩ</string>
+    <string name="cd_app_logo">YouTube LK ලාංඡනය</string>
+    <string name="cd_back">ආපසු යන්න</string>
+    <string name="cd_language">භාෂාව මාරු කරන්න</string>
+    <string name="cd_theme">අඳුරු තේමාව මාරු කරන්න</string>
+    <string name="cd_profile_avatar">පැතිකඩ ඡායාරූපය</string>
+    <string name="cd_channel_avatar">YouTube නාලිකා ඡායාරූපය</string>
+    <string name="cd_video_thumbnail">වීඩියෝ සිඟිති රූපය</string>
+    <string name="cd_ai_banner">AI නිර්මාණකරු මැදිරි බැනරය</string>
+    <string name="cd_hero_banner">YouTube LK මැදිරි බැනරය</string>
+    <string name="cd_copy">පිටපත් කරන්න</string>
+    <string name="cd_share">බෙදාගන්න</string>
+    <string name="cd_refresh">යාවත්කාලීන කරන්න</string>
+    <string name="cd_delete">මකන්න</string>
+    <string name="cd_edit">සංස්කරණය කරන්න</string>
+    <string name="cd_close">වසන්න</string>
+</resources>

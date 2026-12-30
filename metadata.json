@@ -1,0 +1,6 @@
+{
+  "name": "YouTube LK",
+  "description": "YouTube creator studio with real channel analytics, OAuth connection, Sinhala/English support, AI creator tools, subscriptions, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">YouTube LK</string>
+    <string name="tagline">Creator Studio for Sri Lanka &amp; Beyond</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_channel">Channel</string>
+    <string name="nav_ai_studio">AI Studio</string>
+    <string name="nav_plans">Plans</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_app_logo">YouTube LK logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_language">Switch language</string>
+    <string name="cd_theme">Toggle dark mode</string>
+    <string name="cd_profile_avatar">Profile avatar</string>
+    <string name="cd_channel_avatar">YouTube channel avatar</string>
+    <string name="cd_video_thumbnail">Video thumbnail</string>
+    <string name="cd_ai_banner">AI Creator Studio banner</string>
+    <string name="cd_hero_banner">YouTube LK creator studio banner</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_share">Share output</string>
+    <string name="cd_refresh">Refresh data</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_edit">Edit item</string>
+    <string name="cd_close">Close</string>
+</resources>
